@@ -1,0 +1,68 @@
+.cardapio-container {
+  text-align: center;
+}
+
+.cardapio-container h1 {
+  margin-bottom: 30px;
+  color: #d32f2f;
+}
+
+.grade-de-pizzas {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.cartao-pizza {
+  background: white;
+  width: 260px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 7px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.cartao-pizza:hover {
+  transform: translateY(-5px);
+}
+
+.cartao-pizza img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.cartao-pizza h2 {
+  margin: 10px 0;
+  color: #333;
+}
+
+.cartao-pizza p {
+  margin: 5px 0;
+  color: #666;
+}
+
+.cartao-pizza .preco {
+  font-weight: bold;
+  color: #d32f2f;
+  font-size: 1.2rem;
+}
+
+.botao-pedir {
+  display: inline-block;
+  background: #ff9800;
+  padding: 10px 15px;
+  border-radius: 20px;
+  margin-top: 10px;
+  font-weight: bold;
+  color: black;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.botao-pedir:hover {
+  background: #e68900;
+}
